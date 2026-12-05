@@ -2,11 +2,11 @@
 
 小灵自有应用源码保持闭源。本仓库公开的是产品说明、发行记录与第三方资料，不把所有内嵌组件统一重新许可。第三方权利、许可证、必要源码与允许的修改/替换权利分别保留。
 
-## 本次发行版的资料适用范围
+## 0.01 的资料范围
 
-`0.4.0-r18-261120-1044-protected` 继续使用 `xiaoling-1844-third-party-materials.zip` 与 `xiaoling-scan-source-1.1.0.tgz`。已逐字节核对相关内嵌工具、原始模块、来源与许可证条目未变化；历史资料包中的“1844”表示资料首次发布版本，相关 Termux、Frida 更正及库替换说明也适用于本次发行版。
+本版附件 `xiaoling-0.01-third-party-materials.zip` 收录当前工程已有的许可证、组件锁定清单和第三方源码归档。文件逐项列在附件的 `MATERIALS.json` 中，并附 SHA-256。旧版资料仍保留在历史 Release；本版不以旧包与当前 APK 全部一致为前提。
 
-应用的 RT JNI 桥接有更新，不属于第三方资料包原样复用的声明范围。本次比较不等于对全部 DEX 中第三方代码完成逐类审计。下载本次 Release 的 `SHA256SUMS.txt` 校验最新 APK 与资料附件。
+本次新增情绪悬浮球、对话宠物等组件的来源与许可说明，同时保留已有 Rizin、扫描模块、原生反编译器及其他组件资料。材料范围以实际附件清单为准，不将版本索引或上游链接等同于完整对应源码。
 
 ## 对 1844 包内旧说明的更正
 
@@ -25,6 +25,10 @@
 ### RT 原始版本包
 
 发布者已确认取得在公开 APK 中再分发现有 RT 包的许可。旧构建清单中的 `redistribution_permission_not_supplied` 是生成当时未收到授权确认的记录，不代表本次发布者重新授予用户任意修改或转售权。原提供方的频道验证和使用条件仍保留，RT 源码不由扫描模块源码替代。
+
+## ARSCLib 的 Android 适配
+
+本版使用 ARSCLib 1.3.1。构建时仅移除其 JAR 中重复的四个 `org/xmlpull/v1` 类和 `android.util.AttributeSet`、`android.content.res.XmlResourceParser` 两个接口，改用 Android 系统提供的 XML API；ARSCLib 自有解析器、序列化器和其余资源保留。
 
 ## 主要组件
 
