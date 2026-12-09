@@ -14,8 +14,8 @@
 
 ## 当前版本
 
-- 最新完整版：**0.01 · 2026-12-09 副屏与界面修复**。[查看更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-screen)。
-- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261209-screen/xiaoling-0.01-full.apk)：动态画面滑动、Root 副屏启动、液态玻璃界面、历史分页及 Web 回复修复。
+- 最新完整版：**0.01 · 2026-12-09 Web 回复滚动修复**。[查看更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-web-scroll)。
+- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261209-web-scroll/xiaoling-0.01-full.apk)：修复 Web / 富 UI 滑到底时整片回复闪烁，并保留副屏、历史分页及玻璃界面改动。
 - 版本名 0.01、versionCode 98 保持不变；已安装 r98 的设备请从发布页手动下载覆盖安装，本次用发布标签和 SHA-256 区分构建。
 - 本次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)仍可下载，不包含本次更新。
 - Android 8.0 / API 26 起，包含 ARM64 与 ARMv7；独立副屏需要 Android 14 或以上及对应 Root / Shizuku 权限。
@@ -52,13 +52,14 @@
 
 ## 2026-12-09 更新
 
+- **Web 回复滚动**：隔离 Web 内容与玻璃背景的重复绘制路径，改善滑到底、上拉和回弹时整片回复闪烁；保持流式输出、卡片输入及原生玻璃效果。
 - **副屏滑动**：动态视频画面不再反复阻止有效滚动，精确点击和窗口、方向、手动接管校验仍然保留。
 - **Root 启动**：改善连接入口短暂不可用时的启动处理，失败时回传具体原因与退出码。
 - **液态玻璃界面**：对话输入区、侧边列表、主页、项目和设置保持配套风格，增强白色主题的层次。
 - **历史与 Web 回复**：完整显示历史独立于模型上下文，分页查看更早消息；改善异常 Web 围栏和部分流式正文丢失。
 - **保留已有能力**：多模型、记忆笔记、工具、媒体、项目及对话内文字、图文、原生组件和 Web 回复继续使用各自入口。
 
-验证范围与已知限制见[本次发布说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-screen)；此前 [r98 Web 回复更新](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98)继续保留。
+验证范围与已知限制见[本次发布说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-web-scroll)；此前 [r98 Web 回复更新](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98)继续保留。
 
 ## 快速开始
 
