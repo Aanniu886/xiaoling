@@ -14,11 +14,12 @@
 
 ## 当前版本
 
-- 正式版：**0.01 · r98**，versionCode **98**。[查看更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98)。
-- [下载 r98 完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98/xiaoling-0.01-full.apk)：包含工具安装资源，部分环境在软件内按需准备。
-- 此次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)仍可下载，但不包含 r98 的新增修复。
-- Android 8.0 / API 26 起，安装包包含 ARM64 与 ARMv7，完整工具体验以 ARM64 为主。
-- 沿用现有签名，可直接覆盖安装；校验文件见对应发布页。
+- 最新完整版：**0.01 · 2026-12-09 副屏与界面修复**。[查看更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-screen)。
+- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261209-screen/xiaoling-0.01-full.apk)：动态画面滑动、Root 副屏启动、液态玻璃界面、历史分页及 Web 回复修复。
+- 版本名 0.01、versionCode 98 保持不变；已安装 r98 的设备请从发布页手动下载覆盖安装，本次用发布标签和 SHA-256 区分构建。
+- 本次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)仍可下载，不包含本次更新。
+- Android 8.0 / API 26 起，包含 ARM64 与 ARMv7；独立副屏需要 Android 14 或以上及对应 Root / Shizuku 权限。
+- 沿用现有签名，可覆盖安装，校验文件见发布页。
 - 小灵自有应用源码不在此仓库公开；第三方组件资料见[第三方说明](THIRD_PARTY_NOTICES.md)。
 
 ## 功能一览
@@ -49,15 +50,15 @@
 
 各项功能的详细说明与配置入口见[完整功能目录](docs/FEATURES.md)。
 
-## r98 更新
+## 2026-12-09 更新
 
-- **对话内 Web 回复**：HTML/CSS、SVG、Canvas 和本地交互直接嵌入对话，可与文字、图文、原生卡片及图表组合，内容高度自然展开。
-- **预热与流式展示**：提前准备空白渲染器，就绪内容逐块显示，后续内容使用柔光占位；复用现有文档，保留输入和交互状态，减少样式延后出现的闪动。
-- **手机排版适配**：改善窄列长文本、宽表格、多列卡片和大数字的显示；宽表格支持横向滚动，拥挤布局可改为纵向排列。
-- **组件兼容修复**：改善 HTML 别名、原始组件 JSON、XML 围栏误包装及流式结束标记的处理，修复时间线等组件显示为源码的问题。
-- **回答规则保持可编辑**：保留内置回答规则开关与实时编辑；移除新增的美化 Skill 及自动引用。明确要求纯文本或源码时保留对应格式。
+- **副屏滑动**：动态视频画面不再反复阻止有效滚动，精确点击和窗口、方向、手动接管校验仍然保留。
+- **Root 启动**：改善连接入口短暂不可用时的启动处理，失败时回传具体原因与退出码。
+- **液态玻璃界面**：对话输入区、侧边列表、主页、项目和设置保持配套风格，增强白色主题的层次。
+- **历史与 Web 回复**：完整显示历史独立于模型上下文，分页查看更早消息；改善异常 Web 围栏和部分流式正文丢失。
+- **保留已有能力**：多模型、记忆笔记、工具、媒体、项目及对话内文字、图文、原生组件和 Web 回复继续使用各自入口。
 
-完整说明与本轮验证范围见 [r98 发布页](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98)。
+验证范围与已知限制见[本次发布说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-screen)；此前 [r98 Web 回复更新](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98)继续保留。
 
 ## 快速开始
 
