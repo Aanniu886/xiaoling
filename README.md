@@ -14,12 +14,12 @@
 
 ## 当前版本
 
-- 最新完整版：**0.01 · 2026-12-09 Web 回复滚动修复**。[查看更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261209-web-scroll)。
-- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261209-web-scroll/xiaoling-0.01-full.apk)：修复 Web / 富 UI 滑到底时整片回复闪烁，并保留副屏、历史分页及玻璃界面改动。
-- 版本名 0.01、versionCode 98 保持不变；已安装 r98 的设备请从发布页手动下载覆盖安装，本次用发布标签和 SHA-256 区分构建。
-- 本次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)仍可下载，不包含本次更新。
+- 最新完整版：**0.01 · 2026-12-10 回复规则与液态玻璃更新**。[更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261210-reply-glass)。
+- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261210-reply-glass/xiaoling-0.01-full.apk)：可编辑回复规则、模型品牌默认图标、更鲜明的对话玻璃控件；保留离线 Vue、Web 交互与语言执行器。
+- 版本名 0.01、versionCode 98 保持不变；已安装 r98 的设备请手动下载覆盖安装，用发布标签和 SHA-256 区分本次构建。
+- 本次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)继续保留，不包含本次更新。
 - Android 8.0 / API 26 起，包含 ARM64 与 ARMv7；独立副屏需要 Android 14 或以上及对应 Root / Shizuku 权限。
-- 沿用现有签名，可覆盖安装，校验文件见发布页。
+- 沿用现有签名，校验文件见发布页。手机 API 配置、私人提示词和聊天记录不在发布附件中。
 - 小灵自有应用源码不在此仓库公开；第三方组件资料见[第三方说明](THIRD_PARTY_NOTICES.md)。
 
 ## 功能一览
