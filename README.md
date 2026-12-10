@@ -14,8 +14,8 @@
 
 ## 当前版本
 
-- 最新完整版：**0.01 · 2026-12-10 回复规则与液态玻璃更新**。[更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261210-reply-glass)。
-- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261210-reply-glass/xiaoling-0.01-full.apk)：可编辑回复规则、模型品牌默认图标、更鲜明的对话玻璃控件；保留离线 Vue、Web 交互与语言执行器。
+- 最新完整版：**0.01 · 2026-12-10 重新生成与 Web 配图更新**。[更新说明](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r98-20261210-regen-web-images)。
+- [下载最新版完整版](https://github.com/Aanniu886/xiaoling/releases/download/v0.01-r98-20261210-regen-web-images/xiaoling-0.01-full.apk)：修复重新生成任务冲突，接入 Web／Vue 配图并增强加载骨架动画；保留可编辑回复规则、品牌图标与液态玻璃。
 - 版本名 0.01、versionCode 98 保持不变；已安装 r98 的设备请手动下载覆盖安装，用发布标签和 SHA-256 区分本次构建。
 - 本次未更新按需下载版。[r97 按需下载版](https://github.com/Aanniu886/xiaoling/releases/tag/v0.01-r97)继续保留，不包含本次更新。
 - Android 8.0 / API 26 起，包含 ARM64 与 ARMv7；独立副屏需要 Android 14 或以上及对应 Root / Shizuku 权限。
